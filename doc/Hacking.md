@@ -53,6 +53,11 @@ libffi, gobject-introspection, Meson and readline.
     <code>sudo dnf install glib2-devel libffi readline-devel gobject-introspection-devel meson</code>
 </details>
 
+<details>
+    <summary>openSUSE</summary>
+    <code>sudo zypper install glib2-devel libffi-devel readline-devel gobject-introspection-devel meson</code>
+</details>
+
 But, if your system's versions of these packages aren't new enough, then
 the build process will download and build sufficient versions.
 
